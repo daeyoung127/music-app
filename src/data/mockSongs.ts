@@ -1,0 +1,160 @@
+import { SongRecommendation, TalkThread } from '../types';
+
+export const INITIAL_MOCK_SONGS: SongRecommendation[] = [
+  {
+    id: 1,
+    title: '비도 오고 그래서 (Rainy Night ver.)',
+    artist: '헤이즈 (Heize)',
+    keyword: '#비오는날',
+    recommend_reason:
+      '창문을 두드리는 빗소리와 겹쳐질 때 가장 빛나는 곡이에요. 비 오는 밤 혼자 걷거나 작업할 때 마음을 차분하게 가라앉혀 줍니다.',
+    curator_name: '새벽수집가 · Lv.3',
+    likes_count: 1240,
+    badge_text: '오늘 328명이 저장',
+    cover_color: '#1E2942',
+    created_at: '2026-12-03T00:35:00.000Z',
+  },
+  {
+    id: 2,
+    title: '새벽 2시, 너의 창가',
+    artist: '오혁 (OHHYUK)',
+    keyword: '#비오는날',
+    recommend_reason:
+      '비 오는 새벽, 작업실 창밖을 보면서 들으면 딱 좋아요. 고요한 기타 선율이 빗방울과 어우러집니다.',
+    curator_name: '새벽수집가 · Lv.3',
+    likes_count: 842,
+    badge_text: '오늘 241명이 저장',
+    cover_color: '#16213E',
+    created_at: '2026-12-03T00:25:00.000Z',
+  },
+  {
+    id: 3,
+    title: '우산 아래, 우리 둘 (Lo-fi Mix)',
+    artist: '백예린 (Yerin Baek)',
+    keyword: '#비오는날',
+    recommend_reason:
+      '젖은 밤거리를 천천히 걸을 때 추천하는 포근하고 나른한 로파이 사운드입니다.',
+    curator_name: '나른한오후 · Lv.4',
+    likes_count: 615,
+    badge_text: '오늘 194명이 저장',
+    cover_color: '#2B2D42',
+    created_at: '2026-12-03T00:15:00.000Z',
+  },
+  {
+    id: 4,
+    title: 'Midnight Focus (Deep Ambient)',
+    artist: '카더가든 (Car, the garden)',
+    keyword: '#밤샘작업',
+    recommend_reason:
+      '마감 직전 집중력이 떨어질 때 잡념을 지워주는 일정한 리듬감의 새벽 작업용 트랙이에요.',
+    curator_name: '야간비행 · Lv.5',
+    likes_count: 530,
+    badge_text: '오늘 178명이 저장',
+    cover_color: '#1F1D36',
+    created_at: '2026-12-02T23:50:00.000Z',
+  },
+  {
+    id: 5,
+    title: '새벽 공기와 스탠드 불빛',
+    artist: '검정치마 (The Black Skirts)',
+    keyword: '#밤샘작업',
+    recommend_reason:
+      '조용한 책상 위 스탠드 불빛 아래에서 코딩이나 글을 쓸 때 가장 몰입이 잘 되는 곡입니다.',
+    curator_name: '감성튜너 민지',
+    likes_count: 412,
+    badge_text: '오늘 152명이 저장',
+    cover_color: '#24305E',
+    created_at: '2026-12-02T23:10:00.000Z',
+  },
+  {
+    id: 6,
+    title: 'Run Into The Neon',
+    artist: '실리카겔 (Silica Gel)',
+    keyword: '#운동텐션',
+    recommend_reason:
+      '야간 러닝 페이스를 올릴 때 심장 박동에 정확히 맞춰지는 강렬한 신스 록 사운드입니다.',
+    curator_name: '트랙러너 · Lv.4',
+    likes_count: 789,
+    badge_text: '오늘 265명이 저장',
+    cover_color: '#3D1E6D',
+    created_at: '2026-12-02T22:40:00.000Z',
+  },
+  {
+    id: 7,
+    title: 'High Pulse Tempo',
+    artist: '뉴진스 (NewJeans)',
+    keyword: '#운동텐션',
+    recommend_reason:
+      '헬스장 유산소 마지막 15분을 끝까지 버티게 해주는 청량하고 탄력 있는 비트예요.',
+    curator_name: '트랙러너 · Lv.4',
+    likes_count: 910,
+    badge_text: '오늘 289명이 저장',
+    cover_color: '#4338CA',
+    created_at: '2026-12-02T21:55:00.000Z',
+  },
+  {
+    id: 8,
+    title: '한여름 밤의 꿀 (Rainy Ver.)',
+    artist: '산이 & 레이나',
+    keyword: '#비오는날',
+    recommend_reason:
+      '오늘 비 오는데 편의점 파라솔 밑에서 소소하게 기분 전환하며 듣기 딱 좋은 감성 트랙입니다.',
+    curator_name: '소확행수집 · Lv.2',
+    likes_count: 356,
+    badge_text: '오늘 119명이 저장',
+    cover_color: '#2C3E50',
+    created_at: '2026-12-02T21:15:00.000Z',
+  },
+  {
+    id: 9,
+    title: '퇴근길 가로등 아래',
+    artist: '잔나비 (JANNABI)',
+    keyword: '#새벽감성',
+    recommend_reason:
+      '하루를 끝내고 집으로 돌아가는 길, 지친 어깨를 다독여주는 따뜻한 빈티지 밴드 사운드예요.',
+    curator_name: '감성튜너 민지',
+    likes_count: 498,
+    badge_text: '오늘 164명이 저장',
+    cover_color: '#283655',
+    created_at: '2026-12-02T20:30:00.000Z',
+  },
+];
+
+export const INITIAL_TALK_THREADS: TalkThread[] = [
+  {
+    id: 'talk-1',
+    timeAgo: '12분 전 요청',
+    replyCount: 0,
+    isFirstBonus: true,
+    question: '퇴근길 지하철 창밖 보면서 멍때릴 때 듣기 좋은 잔잔한 곡 있을까요?',
+    tags: ['#퇴근길', '#멍때리기'],
+  },
+  {
+    id: 'talk-2',
+    timeAgo: '34분 전 요청',
+    replyCount: 7,
+    isFirstBonus: false,
+    question: '오늘 비 오는데 편의점 파라솔 밑에서 맥주 한 캔 하며 듣고 싶은 노래!',
+    tags: ['#비오는날', '#소소한행복'],
+    featuredSongId: 8,
+    featuredSongTitle: '한여름 밤의 꿀 (Rainy Ver.)',
+    featuredSongArtist: '산이 & 레이나',
+    empathyCount: 23,
+  },
+  {
+    id: 'talk-3',
+    timeAgo: '1시간 전 요청',
+    replyCount: 4,
+    isFirstBonus: false,
+    question: '새벽 2시 과제 마감 직전, 잠 확 깨는 비트 추천좀요!',
+    tags: ['#밤샘작업', '#카페인비트'],
+  },
+];
+
+export const MOOD_SWATCHES = [
+  { label: '미드나잇 블루', color: '#1E2942' },
+  { label: '인디고 나이트', color: '#4338CA' },
+  { label: '바이올렛 딥', color: '#3D1E6D' },
+  { label: '레인 슬레이트', color: '#2C3E50' },
+  { label: '새벽 어스름', color: '#24305E' },
+];
